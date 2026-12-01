@@ -5,8 +5,15 @@
     <link>https://foundandsent.net</link>
     <description>Rescued vintage postcards with their original messages, stamps, and stories. New cards added regularly.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 25 Nov 2026 17:24:07 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:31:47 -0600</lastBuildDate>
     <atom:link href="https://foundandsent.net/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Card #258: North St. Paul, Minnesota — New Year Greeting (1909 (postmarked North Saint Paul, Minn., Dec 30, 1909))</title>
+      <link>https://foundandsent.net/#card-258</link>
+      <guid isPermaLink="true">https://foundandsent.net/#card-258</guid>
+      <description>A sister's New Year thank-you, mailed across town in North St. Paul, Minnesota, Dec 30, 1909: "thanking you for the present you sent me. I am feeling better."</description>
+      <media:thumbnail url="https://raw.githubusercontent.com/jeremy5ive/foundandsent/main/images/1909 - Happy New Year - North St Paul, MN - front.jpeg"/>
+    </item>
     <item>
       <title>Card #257: Victoria, British Columbia — The Gorge (1908 (dated "Victoria August 30. 08"; postmarked Victoria, B.C., Aug 30, 1908))</title>
       <link>https://foundandsent.net/#card-257</link>
