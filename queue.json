@@ -1,29 +1,5 @@
 [
   {
-    "id": 262,
-    "location": "San Diego, California — USO Card from a Navy Father",
-    "address": "U.S. Naval Repair Base, Div. 7-1, San Diego 36, California",
-    "year": "1944 (postmarked San Diego, Calif., Sep 9, 1944)",
-    "sender": "K. S. Elwell Jr., SF3/c (\"your Navy Soller Daddy\"), U.S. Naval Repair Base, Div. 7-1, San Diego 36, Calif.",
-    "recipient": "Juddy [Judy] A. Elwell, Nobleboro, Maine",
-    "notes": "A plain USO correspondence card: the address side has printed \"From\" lines, \"Message Continued Here,\" and \"To\"; the message side carries a small USO flag emblem. The USO (United Service Organizations, founded 1941) handed out free stationery at its servicemen's clubs. No stamp; machine-cancelled San Diego, Calif., Sep 9, 1944, 8:30 AM, sta. 2. The first \"Maine\" is scribbled out and rewritten. The sender was a Shipfitter Third Class at the U.S. Naval Repair Base, San Diego; two months later he mailed card #261 to Alda Elwell at the same address. Here he writes to his little girl, apologizing for the plain card and promising a long-awaited present; \"Dee\" and \"Jene\" are probably her siblings. The message ends with a row of nine X's. Pencil dealer marks \"#1980\" and \"#1021\"[?]. Message: \"My Dear little Judy -: how is you, are you a good girl. this is not a very good card but it is all I have handy. thought that you might[?] like to get mail, tell daddy if you do. daddy like to get mail from his good little angle girl that seem all that he can get from you, daddy is going to send that Present to you to morrow that he has ben going to send for a long time. well Dear Good by a lot of Kisses to you and Dee[?] and Jene[?] kiss them for me. and be good to mama From your Navy Soller Daddy XXXXXXXXX\"",
-    "front": "1944 - War Correspondance - San Diego, CA - front.jpeg",
-    "back": "1944 - War Correspondance - San Diego, CA - back.jpeg",
-    "feed_description": "A sailor in San Diego writes to his little girl in Maine, 1944: \"daddy like to get mail from his good little angle girl… From your Navy Soller Daddy.\"",
-    "map": [
-      {
-        "name": "San Diego, California (postmark)",
-        "lat": 32.7157,
-        "lng": -117.1611
-      },
-      {
-        "name": "Nobleboro, Maine (recipient)",
-        "lat": 44.0798,
-        "lng": -69.4878
-      }
-    ]
-  },
-  {
     "id": 263,
     "location": "Pikes Peak, Colorado — Switchbacks near the Summit",
     "address": "Pikes Peak Highway, Colorado",
