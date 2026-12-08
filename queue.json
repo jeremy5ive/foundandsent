@@ -1,34 +1,5 @@
 [
   {
-    "id": 261,
-    "location": "San Diego, California — Horton Plaza (mailed from National City)",
-    "address": "U.S. Naval Repair Base, Div. 7-1, San Diego, California",
-    "year": "1944 (postmarked National City, Calif., Nov 6, 1944)",
-    "sender": "K. S. Elwell Jr., SF3/c, U.S. Naval Repair Base, Div. 7-1, San Diego",
-    "recipient": "Alda Elwell, Nobleboro, Maine",
-    "notes": "Front: \"Typical Crowd Around San Diego's Famous Plaza\" — a wartime photo of a packed sidewalk at Horton Plaza, sailors and civilians in front of Painless Parker Dentist, Plaza Jewelry, Western Union and the Cabrillo Theatre, whose marquee advertises \"Salute to the Marines\" and \"Street of Chance\" (both 1942–43 films). Back: \"Foto-Gloss\" by M. B. Libman Co., 1240 S. Main, L.A. No stamp — \"Free\" written in the stamp box (servicemen's free mail). Postmarked National City, Calif., Nov 6, 1944, 11:30 AM. The sender was a Shipfitter Third Class at the U.S. Naval Repair Base, San Diego, on the bayfront next to National City. The \"water fountain that turns all colors at night\" is the Broadway Fountain in Horton Plaza, designed by Irving Gill and lit with colored electric lights in 1910. Part of the third line is hidden under the postmark. Same sender as card #262, written to the mother of his little daughter Judy. Pencil dealer mark \"#1986 $1.00\". Message: \"From K S Elwell Jr SF3/c USNRB Div 7-1 San Deigo Calif. this is were the [?] [?] to take anouth one from any Port of San Deigo. I whish you cood see it. there is a water fountain Jest one such that turn all culler at night it Pretty I wihish you cood see it. By love and Kisses\"",
-    "front": "1944 - National City, CA - front.jpeg",
-    "back": "1944 - National City, CA - back.jpeg",
-    "feed_description": "A Navy shipfitter writes home to Maine about San Diego's Horton Plaza fountain, 1944: \"there is a water fountain… that turn all culler at night. I wish you cood see it.\"",
-    "map": [
-      {
-        "name": "San Diego, California (Horton Plaza)",
-        "lat": 32.7157,
-        "lng": -117.1611
-      },
-      {
-        "name": "National City, California (postmark)",
-        "lat": 32.6781,
-        "lng": -117.0992
-      },
-      {
-        "name": "Nobleboro, Maine (recipient)",
-        "lat": 44.0798,
-        "lng": -69.4878
-      }
-    ]
-  },
-  {
     "id": 262,
     "location": "San Diego, California — USO Card from a Navy Father",
     "address": "U.S. Naval Repair Base, Div. 7-1, San Diego 36, California",
