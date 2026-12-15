@@ -1,34 +1,5 @@
 [
   {
-    "id": 263,
-    "location": "Pikes Peak, Colorado — Switchbacks near the Summit",
-    "address": "Pikes Peak Highway, Colorado",
-    "year": "1947 (Summit of Pikes Peak cachet Sep 25, 1947; postmarked Manitou Springs, Colo., Sep 26, 1947)",
-    "sender": "Josie, Charlie, G. Bird[?], Elsie[?], Cleo & \"Pickles\"",
-    "recipient": "Mr. & Mrs. Maynard Abrahams[?], Taft, Texas",
-    "notes": "Front: a linen view of the gravel auto highway looping up the bare, rust-colored upper slopes of Pikes Peak. Back: \"2117 Nearing the Top of Pike's Peak on the Auto Highway, Showing a Portion of the Switchbacks and the Summit of the Peak, 14,109 Feet Above the Sea\"; \"C. T. Art-Colortone\" (Curt Teich, Chicago) for Sanborn Souvenir Co., Denver. Hand-stamped souvenir cachet \"Summit of Pikes Peak, Sep 25, 1947, Altitude 14,110 Feet\" — the summit house kept a rubber stamp for visitors' cards — then machine-postmarked at Manitou Springs, Colo., Sep 26, 1947, 4 PM, with a 1¢ green Washington stamp. The toll highway was built by Spencer Penrose in 1915; today's official elevation is 14,115 ft. Written in faint pencil, signed by a carload of travelers (\"Pickles\" may be a dog). Taft is a small town near Corpus Christi. Dealer sticker \"1843 $0.99\" (same dealer lot as the Trinidad card). Message: \"Boy, this altitude really makes you puff + pant — we were lucky to get to the top — it will be snowing in any day now. Josie, Charlie, G. Bird[?], Elsie[?], Cleo + Pickles\"",
-    "front": "1947 - Pikes Peak - front.jpeg",
-    "back": "1947 - Pikes Peak - back.jpeg",
-    "feed_description": "A carload of Texans at the top of Pikes Peak, Sept. 1947: \"Boy, this altitude really makes you puff + pant — we were lucky to get to the top.\"",
-    "map": [
-      {
-        "name": "Pikes Peak summit, Colorado",
-        "lat": 38.8409,
-        "lng": -105.0423
-      },
-      {
-        "name": "Manitou Springs, Colorado (postmark)",
-        "lat": 38.8597,
-        "lng": -104.9172
-      },
-      {
-        "name": "Taft, Texas (recipient)",
-        "lat": 27.9789,
-        "lng": -97.3986
-      }
-    ]
-  },
-  {
     "id": 264,
     "location": "New Orleans, Louisiana — Huey P. Long Bridge",
     "address": "New Orleans, Louisiana",
