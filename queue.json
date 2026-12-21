@@ -1,35 +1,5 @@
 [
   {
-    "id": 264,
-    "location": "New Orleans, Louisiana — Huey P. Long Bridge",
-    "address": "New Orleans, Louisiana",
-    "year": "1950 (postmarked New Orleans, La., Jul 10, 1950)",
-    "sender": "\"Baby\"",
-    "recipient": "Miss Evelyn Branson[?], Sta. A, Box 178, Abilene, Texas",
-    "message": "Sun. eve. Dear Evelyn — Just ate half a fried chicken — Start my reducing diet tomorrow! It was so good. Having to get back nearer home or start importing water. Am homesick any-way. I do like New Orleans. Rode a streecar from church — fun. Love, Baby",
-    "notes": "Front: \"Huey P. Long Bridge, Across the Mississippi, New Orlean[s], La. — 187\" — a linen view of the long steel truss bridge and its curving trestle approach, a passenger train crossing at sunset. Back: printed history — 4.4 miles long including approaches, cost $13,000,000, two 18 ft. auto roadways, linking the Old Spanish Trail and the Jefferson Highway, central pier resting on sand 170 ft. below the water, 409 ft. high overall. \"New Orleans — America's Most Interesting City\"; published by New Orleans News Co., \"Natural Color\" card made by E. C. Kropp Co., Milwaukee (no. 14951). The bridge, upriver from the city in Jefferson Parish, opened in December 1935 and was named for the governor assassinated that September. 1¢ green Washington stamp, machine-postmarked New Orleans, Jul 10, 1950, 7:30 AM. Written Sunday evening by a homesick traveler who finds the city's water hard to take. The surname could read Bransom or Branson. Pencil dealer mark \"1986 $1.00\".",
-    "front": "1950 - Huey P Long Bridge, New Orleans, LA - front.jpeg",
-    "back": "1950 - Huey P Long Bridge, New Orleans, LA - back.jpeg",
-    "feed_description": "New Orleans to Abilene, 1950: \"Just ate half a fried chicken — Start my reducing diet tomorrow! It was so good.\"",
-    "map": [
-      {
-        "name": "Huey P. Long Bridge, Louisiana",
-        "lat": 29.9436,
-        "lng": -90.168
-      },
-      {
-        "name": "New Orleans, Louisiana (postmark)",
-        "lat": 29.9511,
-        "lng": -90.0715
-      },
-      {
-        "name": "Abilene, Texas (recipient)",
-        "lat": 32.4487,
-        "lng": -99.7331
-      }
-    ]
-  },
-  {
     "id": 265,
     "location": "Buellton, California — U.S. Highway 101 and Andersen's",
     "address": "Buellton, California",
