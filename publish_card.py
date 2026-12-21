@@ -81,10 +81,13 @@ new_card = {
     "year": card["year"],
     "sender": card["sender"],
     "recipient": card["recipient"],
+    "message": card.get("message", ""),
     "notes": card["notes"],
     "front": BASE_IMG + card["front"],
     "back": BASE_IMG + card["back"],
 }
+if card.get("translation"):
+    new_card["translation"] = card["translation"]
 if card.get("link"):
     new_card["link"] = card["link"]
 # Optional: "lead": "back" makes the site open on the written side

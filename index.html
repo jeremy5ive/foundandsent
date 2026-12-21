@@ -464,7 +464,7 @@ let currentPage=1;
 let viewList=[],lbList=[],lbIndex=0,rotation=0,scale=1,flipped=false;
 let panX=0,panY=0,dragging=false,dStartX,dStartY,dPanX,dPanY,searchTerm='';
 let rotY3d=0,rotX3d=-4,lb3dDragging=false,lb3dStartX=0,lb3dStartY=0,lb3dDragMoved=false;
-let messageText='',notesRemainder='';
+let messageText='';
 let tripFilter=null;
 let familyFilter=null;
 let holidayFilter=null;
@@ -505,7 +505,7 @@ const HISTORICAL_TAGS=[
 
 
 
-function searchable(c){return[c.location,c.year,c.sender,c.recipient,c.address,c.notes].filter(Boolean).join(' ').toLowerCase()}
+function searchable(c){return[c.location,c.year,c.sender,c.recipient,c.address,c.message,c.translation,c.notes].filter(Boolean).join(' ').toLowerCase()}
 function escHtml(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function highlight(text,term){if(!term||!text)return escHtml(text||'');const e=term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return escHtml(text).replace(new RegExp('('+e+')','gi'),'<mark>$1</mark>')}
 
@@ -584,35 +584,8 @@ function goPage(n){
   window.scrollTo({top:0,behavior:'smooth'});
 }
 
-// The message runs from the quote after "Message…:" to the first closing quote that ends it (followed by a new
-// sentence, a dash or bracket, or the end of the notes). Double or single quotes both work. A "Translation: “…”"
-// right after it is shown too, and everything else (research, publisher details) stays in Notes.
-// Returns null for unquoted messages.
-function parseMessage(notes){
-  const h=notes.match(/Message(?:[^:]*)?:\s*/);if(!h)return null;
-  const quoted=s=>{
-    const o=s[0],close=o==='“'||o==='"'?'”"':o==='‘'||o==="'"?"’'":null;
-    if(!close)return null;
-    return s.match(new RegExp('^.([\\s\\S]*?\\S)['+close+'](?=\\s+[A-Z0-9(\\[\\u2014\\u2013-]|\\s*$)'));
-  };
-  const after=notes.slice(h.index+h[0].length),m=quoted(after);
-  if(!m)return null;
-  let message=m[1].trim(),rest=after.slice(m[0].length);
-  const t=rest.match(/^\s*(?:English\s+)?Translation:\s*/i),tm=t&&quoted(rest.slice(t[0].length));
-  if(tm){message+='\n\n— Translation —\n'+tm[1].trim();rest=rest.slice(t[0].length+tm[0].length);}
-  return{message,notes:(notes.slice(0,h.index).trim()+' '+rest.trim()).trim()};
-}
-// parseMessage, falling back to the original looser rule for messages without quotes
-function extractMessage(notes){
-  if(!notes)return{message:'',notes:''};
-  const parsed=parseMessage(notes);if(parsed)return parsed;
-  const msgMatch=notes.match(/Message(?:[^:]*)?:\s*[“"]?([\s\S]+?)(?:[”"]?\s*(?:Posted|A |Same|Sent|$))/);
-  if(!msgMatch)return{message:'',notes:''};
-  let rest=notes.substring(0,notes.search(/Message(?:[^:]*)?:/)).trim();
-  const trailMatch=notes.match(/["”]\s*((?:Posted|A |Same|Sent)[^$]+)$/);
-  if(trailMatch)rest+=' '+trailMatch[1].trim();
-  return{message:msgMatch[1].replace(/["“”]$/,'').trim(),notes:rest};
-}
+// What the site shows as the card's message: the transcription, then the English translation if there is one
+function messageFor(c){return(c.message||'')+(c.translation?'\n\n— Translation —\n'+c.translation:'')}
 function lbIsOpen(){return document.getElementById('lightbox').classList.contains('open')}
 function cardIdFromHash(){const m=location.hash.match(/^#card-(\d+)$/);return m?+m[1]:null}
 // Opening a card adds a #card-N history entry, so the browser Back button closes the viewer instead of leaving the site
@@ -640,8 +613,8 @@ function openCardById(id,fromHistory){
 }
 window.addEventListener('popstate',()=>{const id=cardIdFromHash();if(id===null)closeLb(true);else openCardById(id,true);});
 function loadCard(){
-  messageText='';notesRemainder='';
   const c=lbList[lbIndex];
+  messageText=messageFor(c);
   if(lbIsOpen())history.replaceState(history.state,'','#card-'+c.id);
   const imgFront=document.getElementById('img-front');
   imgFront.src='';
@@ -669,15 +642,13 @@ function loadCard(){
   }
   addrLines.innerHTML=mailLines.map(l=>'<div>'+escHtml(l)+'</div>').join('');
   const heroBlock=document.getElementById('lb-hero-block');
-  const ex=extractMessage(c.notes);
-  if(ex.message){messageText=ex.message;notesRemainder=ex.notes;}
   heroBlock.style.display=messageText?'':'none';
   document.getElementById('lb-msg-full').textContent=messageText;
   typeMessage();
   const meta=[
     c.year?{label:'Year',value:c.year}:null,
     c.sender?{label:'From',value:c.sender}:null,
-    notesRemainder?{label:'',value:notesRemainder}:null
+    c.notes?{label:'',value:c.notes}:null
   ].filter(Boolean);
   const notesBlock=document.getElementById('lb-notes-block');
   document.getElementById('lb-meta-grid').innerHTML=meta.map(m=>'<span class="lb-meta-item"><strong>'+escHtml(m.label)+'</strong>'+escHtml(m.value)+'</span>').join('');
@@ -1360,7 +1331,7 @@ renderList=function(){
     const gi=start+i;
     const li=document.createElement('li');
     li.className='postcard-row';
-    const msg=extractMessage(card.notes).message;
+    const msg=messageFor(card);
     const who=[card.sender?'From: '+card.sender:'',card.recipient?'To: '+card.recipient:''].filter(Boolean);
     li.innerHTML='<div class="row-head">'
         +'<div class="row-date" title="'+escHtml(card.year||'')+'">'+highlight(headYear(card.year),searchTerm)+'</div>'
@@ -1371,7 +1342,7 @@ renderList=function(){
       +'<div class="row-location">'+highlight(card.location,searchTerm)+'</div>'
       +(msg
         ?'<div class="row-letter"><p class="row-letter-text">'+highlight(msg,searchTerm)+'</p></div>'
-        :'<div class="row-letter empty">No message was written on this card.</div>')
+        :'<div class="row-letter empty">No transcription for this card. See the notes in the full viewer.</div>')
       +'<button type="button" class="row-open">Open the full viewer \u2192</button>'
       +'</div>';
     wireThumb(li,card);
