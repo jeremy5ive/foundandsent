@@ -92,5 +92,172 @@
     "back": "General Card - back.jpeg",
     "feed_description": "Page three of a letter written across several postcards: \"You see I work all the time, and study right along… What are you going to do Xmas?\"",
     "map": []
+  },
+  {
+    "id": 269,
+    "location": "Detroit, Michigan — Griswold Street and Old City Hall",
+    "address": "Griswold Street, Detroit, Michigan",
+    "year": "Undated (c. 1916 or later, from the printer's number; never mailed)",
+    "sender": "D. D. Julin[?]",
+    "recipient": "Jacques Matrige[?]",
+    "message": "Pour L'ami Jacques Matrige[?] Je t'envoie cette petite carte qui représente le city hall de Detroit; Seulement la carte ne te fait voir que le coin de droite de la place; ou tu vois l'horloge c'est la city hall, même, dit hotél de ville; seulement, on ni vois que la toiture cest tout se que je peu t'expliqué consernant la carte: les compliment de catherine a ta femme et fait les compliment a françois et aux amis de par la pour moi Ton ami D. D. Julin[?]",
+    "translation": "For my friend Jacques Matrige[?]: I'm sending you this little card, which shows the city hall of Detroit. Only, the card just lets you see the right-hand corner of the square. Where you see the clock, that's the city hall itself, called the hôtel de ville; only, you can see nothing but the roof. That's all I can explain to you about the card. Catherine's compliments to your wife, and give my compliments to François and to the friends over there. Your friend, D. D. Julin[?]",
+    "notes": "Front: \"View of Griswold Street from the Majestic Building, Detroit, Mich.\" — skyscrapers, including the twin-towered Dime Building, rising beyond the clock tower and roof of Detroit's old City Hall, with flags flying and crowds on the sidewalks. The writer's complaint is fair: the city hall he wants to show off is mostly roof. City Hall opened in 1871 and was demolished in 1961, its clock tower the last part to fall. Back: Curt Teich & Co., Chicago (\"C.T. American Art\"), number R-62556, which the Newberry Library's Teich guide dates to about 1916. The message fills the whole back, with no address, stamp or postmark, so it was probably sent inside an envelope or handed over. The French is spelled largely by ear (\"se que je peu\", \"consernant\") and is transcribed as written. Both surnames are uncertain readings. Pencil dealer marks, including \"1.00\".",
+    "front": "Unknown 2 - front.jpeg",
+    "back": "Unknown 2 - back.jpeg",
+    "feed_description": "A French-speaking friend in Detroit apologizes for his own postcard: where you see the clock, that's the city hall, \"seulement, on ni vois que la toiture\" — only, you can see nothing but the roof.",
+    "map": [
+      {
+        "name": "Detroit, Michigan (Griswold Street and Old City Hall)",
+        "lat": 42.3314,
+        "lng": -83.0473
+      }
+    ]
+  },
+  {
+    "id": 270,
+    "location": "Walt Disney World, Florida — Admiral Joe Fowler Riverboat, Liberty Square",
+    "address": "Magic Kingdom, Walt Disney World, Lake Buena Vista, Florida",
+    "year": "1973 (dated 12/29; postmarked U.S. Postal Service, FL 333, 31 Dec 1973)",
+    "sender": "John & Louella",
+    "recipient": "Mr. & Mrs. Howard Green, 2802 Ridge Court, Lawrence, Kansas 66044",
+    "message": "12/29 Hi! Spending 5 days in Florida. First stop was Orlando and Disney World. The attractions are larger to accomodate the crowds. There were 64,000 people here with us. Love John & Louella",
+    "notes": "Front: the white sternwheeler Admiral Joe Fowler on the Rivers of America, with the brick Haunted Mansion on the hill to the right and flower beds in the foreground. Back: \"Cruising the Rivers of America. The majestic Admiral Joe Fowler, an authentic steam-powered sternwheeler, sets sail from Liberty Square on a scenic cruise of the frontier 'Rivers of America.'\" © Walt Disney Productions; \"Walt Disney World, The Vacation Kingdom of the World.\" The boat was named for the retired Navy admiral who oversaw construction of Disney's parks. It entered service in October 1971 and was retired in 1980. The 64,000 figure is the writers' own; they visited in the busy week between Christmas and New Year's. Two 3-cent Francis Parkman stamps. The \"333\" postmark is from the Fort Lauderdale area, so the card was mailed farther along on the trip. Pencil dealer mark \"1986 $1.00\".",
+    "front": "1973 - Liberty Square, Steam Powered Sternwheeler - front.jpeg",
+    "back": "1973 - Liberty Square, Steam Powered Sternwheeler - back.jpeg",
+    "feed_description": "Disney World, the week after Christmas 1973: \"The attractions are larger to accomodate the crowds. There were 64,000 people here with us.\"",
+    "map": [
+      {
+        "name": "Walt Disney World, Florida (Liberty Square)",
+        "lat": 28.419,
+        "lng": -81.582
+      },
+      {
+        "name": "Lawrence, Kansas (recipient)",
+        "lat": 38.9717,
+        "lng": -95.2353
+      }
+    ]
+  },
+  {
+    "id": 271,
+    "location": "Paris, France — \"Bonne Fête\" Roses and Horseshoe",
+    "address": "Paris, France",
+    "year": "1932 (dated Paris, 20 July 1932)",
+    "sender": "Anna",
+    "recipient": "\"Chère future Tante\" (Dear future Aunt) — name not given",
+    "message": "Paris le 20 Juillet 32 Chère future Tante A l'occasion de votre fête je viens vous présenter mes meilleurs souhaits de bonheur et de santé. J'ai bien reçu la lettre de ma future cousine mais étant en examens ces jours derniers je n'ai pas eu le temps de lui répondre malgré tout je la remercie beaucoup de sa gentille lettre et je lui écrirais bientôt un petit mot. J'ai passé 5[?] examens et je suis reçue à tous. Je remercie beaucoup mon futur oncle de faire un concours pour moi dès que je reçevrais quelque chose je vous l'écrirais. J'espère que vous êtes complètement remise et en attendant le plaisir de vous lire et de vous voir recevez chère future Tante mes meilleurs baisers Présentez mes amitiés à mon futur Oncle et embrassez bien Jacqueline pour moi. Mes Parents vous envoient à tous leurs bonnes amitiés Anna",
+    "translation": "Paris, July 20, 1932. Dear future Aunt, On the occasion of your fête, I send you my best wishes for happiness and health. I did receive my future cousin's letter, but as I have been in exams these last few days I haven't had time to answer her. All the same, I thank her very much for her kind letter, and I'll write her a little note soon. I took 5[?] exams and passed them all. Many thanks to my future uncle for doing a competition for me; as soon as I receive something I'll write to tell you. I hope you are completely recovered, and while I look forward to hearing from you and seeing you, dear future Aunt, please accept my best kisses. Give my regards to my future Uncle and a big kiss to Jacqueline for me. My parents send you all their warm regards. Anna",
+    "notes": "Front: pink roses, rosebuds and clover wound around an old horseshoe, with the greeting \"Bonne fête\" in script, its last letters hidden by the stamp. A \"fête\" could be a birthday or a saint's name day. Back: deckle-edged card, printed number 647. The writer calls everyone \"future\" — aunt, uncle and cousin — which suggests a wedding was about to join the two families. It isn't clear what kind of competition (\"concours\") the uncle was entering for her. The red 50-centime French stamp was stuck on the picture side, where a wavy-line cancel crosses it; part of it has torn away. The message covers the whole back, leaving no recipient's name or address.",
+    "front": "1932 - front.jpeg",
+    "back": "1932 - back.jpeg",
+    "feed_description": "Paris, July 1932: Anna writes to her \"chère future Tante\" with roses, a lucky horseshoe and good news — she passed all her exams.",
+    "map": [
+      {
+        "name": "Paris, France",
+        "lat": 48.8566,
+        "lng": 2.3522
+      }
+    ]
+  },
+  {
+    "id": 272,
+    "location": "Straits of Mackinac, Michigan — Mackinac Bridge Under Construction",
+    "address": "Straits of Mackinac, Michigan",
+    "year": "1956 (dated 6-26-56; postmarked Mackinaw City, Mich., June 1956)",
+    "sender": "Barbara & Helen",
+    "recipient": "Mr. & Mrs. Leo Miller, 515 Richmond St., Kendallville, Indiana",
+    "message": "6-26-56 We went out to Mackinac Island today. We came north to be cool, but it is almost too cool. We are not sure how we will come home — down the east side, thru the center, or down the west side. We ran into a long detour on 27. Love Barbara & Helen",
+    "notes": "Front: \"Mackinac Straits Bridge\" — the bridge partway through construction, with two tall red towers standing in the blue straits and barges, cranes and unfinished piers strung across the water. Back: \"A bird's eye view of the world's longest suspension bridge being built between Michigan's upper and lower peninsulas. Viewing stands and progress report boards are constructed on both shores to permit one an excellent view of the work in progress.\" Plastichrome by Colourpicture Publishers, Boston, P13227; published by the Hiawatha Card Co., Ypsilanti, which also advertised eight color slides of the bridge for $2.00. Construction began in 1954 and the bridge opened to traffic on November 1, 1957, so Barbara and Helen saw it about 16 months before the first cars crossed. \"27\" is U.S. 27, then a main route up the middle of the state. 2-cent John Adams stamp.",
+    "front": "1956 - Mackinac Straits Bridge, MI - front.jpeg",
+    "back": "1956 - Mackinac Straits Bridge, MI - back.jpeg",
+    "feed_description": "The Mackinac Bridge, half built, June 1956: \"We came north to be cool, but it is almost too cool.\"",
+    "map": [
+      {
+        "name": "Straits of Mackinac, Michigan (Mackinac Bridge)",
+        "lat": 45.8174,
+        "lng": -84.7278
+      },
+      {
+        "name": "Kendallville, Indiana (recipient)",
+        "lat": 41.4414,
+        "lng": -85.265
+      }
+    ]
+  },
+  {
+    "id": 273,
+    "location": "Yellow Roses — Greeting Card to Aimée (France)",
+    "address": "",
+    "year": "1920 (dated 27/4/20, i.e. April 27, 1920)",
+    "sender": "Berthe",
+    "recipient": "Aimée",
+    "message": "Le 27/4/20 Chère Aimée, Je reçois à l'instant ton pneumatique et te remercie de m'avoir prévenue. Comme tu me le dis, tu auras du monde à dîner. Amuse-toi bien et je profite de cette carte pour te souhaiter mes meilleurs vœux de bonne fête. Au revoir ma grande et à demain Bons bécots Berthe",
+    "translation": "April 27, 1920. Dear Aimée, I've just this moment received your pneumatique, and thank you for letting me know. As you tell me, you'll be having people to dinner. Have a good time, and I'm taking the opportunity of this card to send you my best wishes for your fête. Goodbye, my big girl, and see you tomorrow. Lots of kisses, Berthe",
+    "notes": "Front: yellow and orange roses against a mottled green ground, the color apparently applied by stencil, signed \"M. Houillon[?]\". The surface has peeled away in several places, taking most of a printed or painted caption with it; only \"JE\" can be read. Back: \"Carte Postale,\" divided back, publisher's initials \"M. H.\" in a small box, one corner torn off. A \"pneumatique\" was an express letter shot through underground tubes by compressed air. Paris had the best-known network, delivering across the city within a few hours, so both women quite possibly lived there, though the card doesn't say. A \"fête\" could be a birthday or a saint's name day. No address, stamp or postmark, so it was probably sent in an envelope or delivered by hand.",
+    "front": "Unknown 3 - front.jpeg",
+    "back": "Unknown 3 - back.jpeg",
+    "feed_description": "April 27, 1920: Berthe has just received Aimée's \"pneumatique\" — a letter sent by compressed-air tube — and answers with yellow roses and \"bons bécots.\"",
+    "map": []
+  },
+  {
+    "id": 274,
+    "location": "San Francisco, California — Coit Tower, Telegraph Hill",
+    "address": "1 Telegraph Hill Blvd., San Francisco, California",
+    "year": "1947 (postmarked San Francisco, Calif., Jul 30, 1947)",
+    "sender": "Father (Mr. Staehle[?])",
+    "recipient": "Miss Hatty Staehle, 270-11 Union Turnpike, P.O. New Hyde Park, Long Island, N.Y.",
+    "message": "Dear Daughter Hatty, wish you could be with me and see all the nice places I sure[?] Had a wonderful trip Mountains and Mountains and the beautiful Pacific. Greetings your Father",
+    "notes": "Front: \"Coit Memorial, Telegraph Hill, San Francisco, Calif.\" — a linen card of the fluted white tower under a streaked sunset sky, with two 1930s cars and red flowers at its base. © Stanley A. Piltz. Back: \"This monument was erected on top of Telegraph Hill in memory of Lillie Hitchcock Coit from funds left by her to beautify San Francisco. Lillie Coit was a San Francisco pioneer and, although a woman, took an exceptional interest and activity in Volunteer Fire Department activities of that day, being decorated with the Gold Star of the V.F.D.\" Stanley A. Piltz Company, San Francisco, \"Pictorial Wonderland\" Art Tone Series, no. 29; the production number 8A-H2825 dates the printing to 1938, nine years before it was mailed. The tower was completed in 1933. Slogan cancel: \"Save the Easy Way, Buy U.S. Bonds on Payroll Savings.\" 1-cent George Washington stamp. The father's surname isn't written; it is assumed from his daughter's.",
+    "front": "1947 - Coit Memorial, Telegraph Hill, San Francisco, CA - front.jpeg",
+    "back": "1947 - Coit Memorial, Telegraph Hill, San Francisco, CA - back.jpeg",
+    "feed_description": "A father writes home to Long Island from San Francisco, 1947: \"Mountains and Mountains and the beautiful Pacific.\"",
+    "map": [
+      {
+        "name": "San Francisco, California (Coit Tower)",
+        "lat": 37.8024,
+        "lng": -122.4058
+      },
+      {
+        "name": "New Hyde Park, New York (recipient)",
+        "lat": 40.7352,
+        "lng": -73.6883
+      }
+    ]
+  },
+  {
+    "id": 275,
+    "location": "Graf, Nebraska — \"Loving Birthday Wishes\"",
+    "address": "Graf, Nebraska",
+    "year": "c. 1908–1912 (postmarked Jul 2[?], 19[??] — last two year digits hidden by the stamp; estimated from the stamp design)",
+    "sender": "Hulda",
+    "recipient": "Mrs. Will (Blanch) Graf, Graf, Nebraska",
+    "message": "Dear Blanch,- This has sure been a busy day. The Grandmothers have been canning peaches for me. canned 34 qts. May You have many more happy birthdays Hulda.",
+    "notes": "Front: an embossed open book edged in gold, with a basket of blue forget-me-nots tied with a blue ribbon. Printed \"Loving Birthday Wishes,\" with \"To Blanch\" and \"From Hulda\" filled in by hand. Back: \"Post Card,\" divided back, no publisher named. The green 1-cent Franklin stamp with \"ONE CENT\" spelled out belongs to the series introduced in 1908; the design was replaced in 1912, so the card most likely dates from about then. The postmark appears to be a railway one, applied on a mail train: it begins \"CHI.\" (Chicago) and includes a train number, but the rest is only partly legible. Graf was a small community in Johnson County, southeastern Nebraska, now listed as a historical place. Mrs. Graf shared its name; whether her husband's family gave it to the town isn't confirmed.",
+    "front": "1930 - Bday card - front.jpeg",
+    "back": "1930 - Bday card - back.jpeg",
+    "feed_description": "A birthday card to Mrs. Will Graf of Graf, Nebraska: \"The Grandmothers have been canning peaches for me. canned 34 qts.\"",
+    "map": [
+      {
+        "name": "Graf, Nebraska (recipient)",
+        "lat": 40.4,
+        "lng": -96.1
+      }
+    ]
+  },
+  {
+    "id": 276,
+    "location": "\"Heureuse Pâques\" — Wartime Easter Card from France",
+    "address": "",
+    "year": "1916 (dated 19 April 1916)",
+    "sender": "Aimé",
+    "recipient": "Jeanne (his wife)",
+    "message": "Le 19 Avril 1916 Chère Jeanne J'ai reçu ta carte du 15[?]. J'attends avec impatience la lettre de Pierrot, tu lui feras de gros baisers pour moi, pour ses[?] fêtes de Pâques reçois ainsi que Marie toute mon amitié Ton mari qui t'aime et t'embrasse bien fort. Aimé",
+    "translation": "April 19, 1916. Dear Jeanne, I received your card of the 15th[?]. I'm waiting impatiently for Pierrot's letter; give him big kisses from me. For the[?] Easter holidays, please accept, along with Marie, all my affection. Your husband who loves you and hugs you tight. Aimé",
+    "notes": "Front: \"Heureuse Pâques\" (Happy Easter) — a hand-tinted photograph of a huge Easter egg in a basket of roses and tulips, tied with blue, white and red ribbons, with painted eggs in front. Marked \"E.M 40 bis\". Back: \"Tirage Bromure G. Piprot, Boulogne-sur-Seine. Visé Paris Numéro au verso\" — \"visé\" marks a card passed by the wartime censors. Easter fell on April 23 in 1916, four days after Aimé wrote, during the Battle of Verdun. He was away from his wife and waiting for a letter from Pierrot, probably their son. He may have been a soldier, as so many French husbands were that spring, but the card doesn't say. Written in faint pencil, with no address, stamp or postmark, so it was probably sent in an envelope. Pencil dealer mark \"1.00\".",
+    "front": "1916 - front.jpeg",
+    "back": "1916 - back.jpeg",
+    "feed_description": "Easter 1916, in the middle of the war: Aimé writes to his wife Jeanne that he is waiting impatiently for Pierrot's letter. \"Ton mari qui t'aime et t'embrasse bien fort.\"",
+    "map": []
   }
 ]
